@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "baseStarter",
-            url: "https://github.com/DaouMobile/DOP-iOS-KMP-XCFramework/releases/download/v1.0.158/KMP_1.0.158.zip",
-            checksum: "f1196240563b6397fa18858847cd374d83bac94db3fa942d6346c743a71977d0"
+            url: "https://github.com/DaouMobile/DOP-iOS-KMP-XCFramework/releases/download/v1.0.159/KMP_1.0.159.zip",
+            checksum: "9940d5162ecc7a54ed42aa2deaa2df99d8e9e33f2891909994abd033e6c6c4e3"
         )
     ]
 )
